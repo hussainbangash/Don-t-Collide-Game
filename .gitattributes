@@ -1,0 +1,5 @@
+# The .ipynb files are Unity C# scripts that were exported through Jupyter.
+# Without this, GitHub reports the whole repository as "Jupyter Notebook",
+# which misrepresents what the project is.
+*.ipynb linguist-documentation
+Scripts/*.cs linguist-detectable
